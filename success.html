@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Issue Submitted Successfully</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: url("bg.jpg") no-repeat center center fixed;
+            background-size: cover;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .success-box {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 35px 40px;
+            border-radius: 18px;
+            text-align: center;
+            width: 420px;
+            box-shadow: 0 0 30px rgba(0,0,0,0.3);
+        }
+
+        .success-box i {
+            font-size: 60px;
+            color: #28a745;
+            margin-bottom: 15px;
+        }
+
+        .success-box h2 {
+            margin-bottom: 10px;
+            color: #222;
+        }
+
+        .success-box p {
+            font-size: 15px;
+            color: #333;
+        }
+
+        .ref {
+            margin-top: 15px;
+            font-weight: bold;
+            font-size: 16px;
+            color: #0066cc;
+        }
+
+        .btn {
+            margin-top: 25px;
+            display: inline-block;
+            padding: 10px 18px;
+            background: #000;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+
+        .btn:hover {
+            background: #222;
+        }
+    </style>
+</head>
+<body>
+
+<div class="success-box">
+    <i class="fa-solid fa-circle-check"></i>
+    <h2>Issue Submitted Successfully</h2>
+
+    <p>
+        Thank you for reporting the issue.<br>
+        Our Smart City team will review it shortly.
+    </p>
+
+    <div class="ref" id="refId"></div>
+
+    <a href="/" class="btn">
+        <i class="fa-solid fa-arrow-left"></i> Submit Another Issue
+    </a>
+</div>
+
+<script>
+    const params = new URLSearchParams(window.location.search);
+    const ref = params.get("ref");
+    if (ref) {
+        document.getElementById("refId").innerText =
+            "Reference ID: " + ref;
+    }
+</script>
+
+</body>
+</html>

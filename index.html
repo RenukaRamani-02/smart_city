@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart City Issue Reporting</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2 class="title">
+        <i class="fa-solid fa-city title-icon"></i>
+        SMART CITY ISSUE REPORTING
+    </h2>
+
+    <form action="/submit" method="post" enctype="multipart/form-data">
+
+        <!-- Name -->
+        <div class="form-group">
+            <label><i class="fa-solid fa-user icon user"></i> Name</label>
+            <input type="text" name="name" placeholder="Enter your name" required>
+        </div>
+
+        <!-- Email -->
+        <div class="form-group">
+            <label><i class="fa-solid fa-envelope icon email"></i> Email</label>
+            <input type="email" name="email" placeholder="Enter your email" required>
+        </div>
+
+        <!-- City -->
+        <div class="form-group">
+            <label><i class="fa-solid fa-building icon city"></i> City</label>
+            <input type="text" name="city" placeholder="City name" required>
+        </div>
+
+        <!-- Area -->
+        <div class="form-group">
+            <label><i class="fa-solid fa-location-dot icon area"></i> Area</label>
+            <input type="text" name="area" placeholder="Area name" required>
+        </div>
+
+        <!-- Street -->
+        <div class="form-group">
+            <label><i class="fa-solid fa-road icon street"></i> Street</label>
+            <input type="text" name="street" placeholder="Street / Road" required>
+        </div>
+
+        <!-- Issue Type -->
+        <div class="form-group">
+            <label><i class="fa-solid fa-triangle-exclamation icon issue"></i> Issue Type</label>
+            <select name="issue" required>
+                <option value="">Select issue</option>
+                <option>Pothole</option>
+                <option>Street Light</option>
+                <option>Garbage</option>
+                <option>Water Facility</option>
+                <option>Other</option>
+            </select>
+        </div>
+
+        <!-- Description -->
+        <div class="form-group">
+            <label><i class="fa-solid fa-comment icon desc"></i> Issue Description</label>
+            <textarea name="description" placeholder="Describe the issue..." required></textarea>
+        </div>
+
+        <!-- Upload Image -->
+        <div class="form-group">
+            <label><i class="fa-solid fa-image icon img"></i> Upload Image</label>
+            <input type="file" name="image" accept="image/*" required>
+        </div>
+
+        <!-- Submit -->
+        <button type="submit">
+            <i class="fa-solid fa-paper-plane"></i> Submit Issue
+        </button>
+
+    </form>
+</div>
+
+</body>
+</html>

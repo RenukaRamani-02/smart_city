@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+    background: url("bg.jpg") no-repeat center center fixed;
+    background-size: cover;
+
+    /* 🔥 MOST IMPORTANT FIX */
+    height: auto;
+    min-height: 100vh;
+    overflow-y: scroll;
+}
+
+/* Container */
+.container {
+    width: 520px;
+    margin: 40px auto;
+
+    background: rgba(64, 224, 208, 0.95);
+    padding: 25px;
+
+    border-radius: 16px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.3);
+
+    /* 🔥 NO HEIGHT LIMIT */
+    height: auto;
+}
+
+/* Title */
+.title {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+.title-icon {
+    color: #ac0619;
+}
+
+/* Form groups */
+.form-group {
+    margin-bottom: 14px;
+}
+
+/* Labels */
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #000;
+}
+
+/* Inputs */
+input, select, textarea {
+    width: 100%;
+    padding: 9px;
+    border-radius: 6px;
+    border: none;
+    font-size: 14px;
+}
+
+/* Textarea */
+textarea {
+    resize: none;
+    height: 80px;
+}
+
+/* Button */
+button {
+    width: 100%;
+    background: #000;
+    color: #fff;
+    padding: 11px;
+    font-size: 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #222;
+}
+
+/* ICON COLORS (UNCHANGED) */
+.icon.user { color: #1e90ff; }
+.icon.email { color: #ff4500; }
+.icon.city { color: #2e8b57; }
+.icon.area { color: #8a2be2; }
+.icon.street { color: #a0522d; }
+.icon.issue { color: #ff0000; }
+.icon.desc { color: #000080; }
+.icon.img { color: #006400; }
+
